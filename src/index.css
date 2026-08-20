@@ -1,0 +1,10 @@
+html {
+  background: #0b111a;
+}
+body {
+  min-width: 320px;
+}
+::selection {
+  background: #43d9d044;
+  color: #fff;
+}
